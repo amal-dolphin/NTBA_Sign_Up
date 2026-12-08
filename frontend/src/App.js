@@ -3,7 +3,6 @@ import { SmoothScroll } from "@/components/site/SmoothScroll";
 import { Starfield } from "@/components/site/Starfield";
 import { Nav } from "@/components/site/Nav";
 import { Hero } from "@/components/site/Hero";
-import { SignupSection } from "@/components/site/SignupSection";
 import { ScreensSection } from "@/components/site/ScreensSection";
 import { Benefits } from "@/components/site/Benefits";
 import { Platform } from "@/components/site/Platform";
@@ -23,7 +22,7 @@ function App() {
           <Benefits />
           <Platform />
           <Trusted />
-          <SignupSection />
+          {/* <SignupSection /> */}
         </main>
         <Footer />
       </div>
